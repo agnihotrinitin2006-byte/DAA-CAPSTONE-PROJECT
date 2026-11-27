@@ -2,7 +2,7 @@
 
 **Course:** Design & Analysis of Algorithms (`ETCCDA302`)  
 **Programme:** B.Tech CSE & Specializations — K.R. Mangalam University  
-**Faculty:** Dr. Shweta Agarwal  
+**Faculty:** Dr. Ruchika Bhakhar  
 
 An integrated Python application simulating an intelligent courier planning system using **Sorting**, **0/1 Knapsack Dynamic Programming**, **Dijkstra's Shortest-Path Algorithm**, and **Nearest-Neighbor TSP Approximation (+ 2-Opt optimization)**, with zero external library dependencies.
 
